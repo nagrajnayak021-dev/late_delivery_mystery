@@ -1,18 +1,18 @@
 # late_delivery_mystery
 An end-to-end data analysis project that finds out why food deliveries are late, and what a delivery app can do about it.
 
-The problem
+#The problem
 A food delivery app in Noida and Greater Noida sees rising late-delivery complaints. The goal: find out why orders are late and recommend what to fix.
 
-Dataset
+#Dataset
 Practice dataset of 1,525 orders (1,500 after removing duplicates), 13 columns: order date and time, restaurant type, area, distance, weather, rider rating, prep time, promised time, delivery time, order value and customer rating. It is not real company data. It was built to behave like a real delivery app.
 
 An order is late if it arrives more than 5 minutes after the promised time.
 
-Tools used
+#Tools used
 Excel, Power Query, PostgreSQL, Python (NumPy, Pandas, Matplotlib, Seaborn), Power BI, Git and GitHub, PyCharm.
 
-Project structure
+#Project structure
 data/raw: original file, never edited
 data/clean: cleaned file
 excel: Excel and Power Query work
@@ -44,13 +44,13 @@ Track late %, average delay and rush-hour late % every week
 Charts
 Late by hour Late by area Weather vs rush hour Weather vs rush hour Promised vs actual
 
-Dashboard
+#Dashboard
 Power BI dashboard
 
-Limitations
+#Limitations
 This is practice data. It does not show why rush hours are slow (rider supply, restaurant delays or traffic). That would need more data.
 
-How to run
+#How to run
 Install the libraries from requirements.txt
 Run python/01_analysis.py, then 02_charts.py, then 03_business.py
 Open the dashboard in Power BI Desktop
